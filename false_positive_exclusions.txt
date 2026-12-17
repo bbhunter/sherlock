@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carrd
 Championat
 Chatujme.cz
 Codolio
@@ -16,6 +18,7 @@ Instapaper
 Itch.io
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -32,6 +35,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -43,3 +47,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
+xHamster
