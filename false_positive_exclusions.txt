@@ -6,18 +6,18 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerOne
+GitHub
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -47,4 +47,3 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
-xHamster
